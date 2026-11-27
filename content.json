@@ -1,7 +1,7 @@
 {
-  "name": "FitShop",
-  "tagline": "Sportswear & perlengkapan gym original",
-  "badge": "Buka setiap hari · 09.00–21.00",
+  "name": "FITSHOP Grosir",
+  "tagline": "Grosir Snack & Parabot — harga grosir, bisa ecer",
+  "badge": "Buka setiap hari · 08.00–20.00",
   "site_url": "https://fitshop.bgcipta.web.id/",
   "location": {
     "title": "Lokasi Toko",
@@ -12,35 +12,35 @@
     "title": "WhatsApp Admin",
     "subtitle": "Fast response · tanya stok & order",
     "number": "6285882693768",
-    "message": "Halo admin FitShop, saya mau tanya produk 🙏"
+    "message": "Halo admin FITSHOP Grosir, saya mau tanya produk 🙏"
   },
   "testimonials": {
     "title": "Testimoni",
     "subtitle": "Apa kata pelanggan kami",
     "items": [
       {
-        "name": "Rina A.",
-        "city": "Jakarta",
+        "name": "Arif",
+        "city": "",
         "rating": 5,
-        "text": "Bahan leggingnya adem dan nggak nerawang. Pengiriman cepat, adminnya ramah banget!"
+        "text": "Bagus, grosiran murah."
       },
       {
-        "name": "Dimas P.",
-        "city": "Bekasi",
+        "name": "Fajar",
+        "city": "",
         "rating": 5,
-        "text": "Beli dumbbell + matras, packing rapi dan aman. Harga bersaing, recommended."
+        "text": "Barangnya murah meriah dan pelayanan top banget."
       },
       {
-        "name": "Sarah K.",
-        "city": "Depok",
+        "name": "Bunda Yani",
+        "city": "",
         "rating": 5,
-        "text": "Sport bra-nya pas dan nyaman dipakai HIIT. Udah repeat order 3x."
+        "text": "blablababl"
       },
       {
-        "name": "Fajar R.",
-        "city": "Tangerang",
-        "rating": 4,
-        "text": "Kaos dry-fit kualitas oke, cepat kering. Next mau coba jaket trainingnya."
+        "name": "Bunga",
+        "city": "",
+        "rating": 5,
+        "text": "blabalba"
       }
     ]
   }

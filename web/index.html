@@ -9,8 +9,10 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{.Name}}">
   <meta property="og:description" content="{{.Tagline}}">
-  {{with .SiteURL}}<meta property="og:url" content="{{.}}">{{end}}
-  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+  {{with .SiteURL}}<meta property="og:url" content="{{.}}">
+  <meta property="og:image" content="{{.}}static/logo.png">{{end}}
+  <link rel="icon" href="static/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="static/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -21,8 +23,8 @@
 
   <main class="wrap">
     <header class="profile reveal">
-      <div class="avatar"><span>{{.Initial}}</span></div>
-      <h1>{{.Name}}</h1>
+      <div class="logo"><img src="static/logo.png" alt="{{.Name}}" width="532" height="521"></div>
+      <h1 class="sr-only">{{.Name}}</h1>
       <p class="tagline">{{.Tagline}}</p>
       {{with .Badge}}<span class="badge"><i class="dot"></i>{{.}}</span>{{end}}
     </header>
