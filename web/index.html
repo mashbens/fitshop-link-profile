@@ -10,20 +10,20 @@
   <meta property="og:title" content="{{.Name}}">
   <meta property="og:description" content="{{.Tagline}}">
   {{with .SiteURL}}<meta property="og:url" content="{{.}}">
-  <meta property="og:image" content="{{.}}static/logo.png">{{end}}
-  <link rel="icon" href="static/logo.png" type="image/png">
-  <link rel="apple-touch-icon" href="static/logo.png">
+  <meta property="og:image" content="{{.}}static/logo-square.png">{{end}}
+  <link rel="icon" href="static/logo-square.png" type="image/png">
+  <link rel="apple-touch-icon" href="static/logo-square.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="static/style.css">
+  <link rel="stylesheet" href="static/style.css?v=3">
 </head>
 <body>
   <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="grid"></span></div>
 
   <main class="wrap">
     <header class="profile reveal">
-      <div class="logo"><img src="static/logo.png" alt="{{.Name}}" width="532" height="521"></div>
+      <div class="logo"><img src="static/logo.png?v=3" alt="{{.Name}}" width="519" height="148"></div>
       <h1 class="sr-only">{{.Name}}</h1>
       <p class="tagline">{{.Tagline}}</p>
       {{with .Badge}}<span class="badge"><i class="dot"></i>{{.}}</span>{{end}}
@@ -83,6 +83,6 @@
     </div>
   </dialog>
 
-  <script src="static/app.js" defer></script>
+  <script src="static/app.js?v=3" defer></script>
 </body>
 </html>

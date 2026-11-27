@@ -34,13 +34,19 @@
         "name": "Bunda Yani",
         "city": "",
         "rating": 5,
-        "text": "blablababl"
+        "text": "Buahnya segar-segar, manis, dan harganya bersahabat. Langganan belanja buah buat keluarga di sini."
       },
       {
         "name": "Bunga",
         "city": "",
         "rating": 5,
-        "text": "blabalba"
+        "text": "Parabotnya kualitas bagus, kokoh dan awet. Harga grosir tapi barangnya nggak murahan."
+      },
+      {
+        "name": "Mas Bagas",
+        "city": "",
+        "rating": 5,
+        "text": "Frozen food-nya mantap, masih beku pas sampai dan pilihannya lengkap. Stok aman buat di rumah."
       }
     ]
   }
