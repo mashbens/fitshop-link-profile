@@ -1,0 +1,5 @@
+bin
+.git
+deploy
+*.log
+.env

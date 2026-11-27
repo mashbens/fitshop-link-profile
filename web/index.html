@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b0d">
+  <title>{{.Name}} — {{.Tagline}}</title>
+  <meta name="description" content="{{.Tagline}}. Lokasi toko, WhatsApp admin, dan testimoni pelanggan.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{.Name}}">
+  <meta property="og:description" content="{{.Tagline}}">
+  {{with .SiteURL}}<meta property="og:url" content="{{.}}">{{end}}
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="grid"></span></div>
+
+  <main class="wrap">
+    <header class="profile reveal">
+      <div class="avatar"><span>{{.Initial}}</span></div>
+      <h1>{{.Name}}</h1>
+      <p class="tagline">{{.Tagline}}</p>
+      {{with .Badge}}<span class="badge"><i class="dot"></i>{{.}}</span>{{end}}
+    </header>
+
+    <nav class="links">
+      <a class="card reveal" style="--d:1" href="{{.Location.MapsURL}}" target="_blank" rel="noopener">
+        <span class="icon i-loc">
+          <svg viewBox="0 0 24 24"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        </span>
+        <span class="text"><b>{{.Location.Title}}</b><small>{{.Location.Subtitle}}</small></span>
+        <span class="arrow"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+
+      <a class="card card-primary reveal" style="--d:2" href="{{.WhatsAppURL}}" target="_blank" rel="noopener">
+        <span class="icon i-wa">
+          <svg viewBox="0 0 24 24" class="fill"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.17-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.07.9.92-2.99-.2-.31a8.2 8.2 0 1 1 6.85 3.73Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.17-.29.19-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.71-1.33.08-.16.04-.3-.02-.43l-.75-1.8c-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.76 4.76 0 0 0 1 2.53 10.9 10.9 0 0 0 4.17 3.68c1.55.67 2.16.73 2.94.61.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.1-.22-.17-.46-.28Z"/></svg>
+        </span>
+        <span class="text"><b>{{.WhatsApp.Title}}</b><small>{{.WhatsApp.Subtitle}}</small></span>
+        <span class="arrow"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+
+      <button class="card reveal" style="--d:3" type="button" data-open="testi">
+        <span class="icon i-star">
+          <svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg>
+        </span>
+        <span class="text"><b>{{.Testimonials.Title}}</b><small>{{.Testimonials.Subtitle}}</small></span>
+        <span class="arrow"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span>
+      </button>
+    </nav>
+
+    <footer class="foot reveal" style="--d:4">© <span id="y"></span> {{.Name}}</footer>
+  </main>
+
+  <dialog id="testi" class="sheet" aria-labelledby="testi-title">
+    <div class="sheet-inner">
+      <div class="handle" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <div>
+          <h2 id="testi-title">{{.Testimonials.Title}}</h2>
+          <p>{{.Testimonials.Subtitle}}</p>
+        </div>
+        <button class="close" type="button" data-close aria-label="Tutup">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <ul class="testi-list">
+        {{range .Testimonials.Items}}
+        <li class="testi">
+          <div class="stars" aria-label="{{.Rating}} dari 5 bintang">{{range stars .Rating}}<i class="{{if .}}on{{end}}">★</i>{{end}}</div>
+          <p>“{{.Text}}”</p>
+          <div class="who"><span class="mini">{{first .Name}}</span><b>{{.Name}}</b>{{with .City}}<small>· {{.}}</small>{{end}}</div>
+        </li>
+        {{end}}
+      </ul>
+      <a class="sheet-cta" href="{{.WhatsAppURL}}" target="_blank" rel="noopener">Order sekarang via WhatsApp</a>
+    </div>
+  </dialog>
+
+  <script src="static/app.js" defer></script>
+</body>
+</html>

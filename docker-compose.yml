@@ -1,0 +1,14 @@
+# Dipakai di VM: container ikut network app_net milik nginx (/root/nginx),
+# lalu nginx meneruskan fitshop.bgcipta.web.id ke port 8080 di sini. Tidak membuka port ke host.
+services:
+  fitshop:
+    build: .
+    image: fitshop-linktree
+    container_name: fitshop-linktree
+    restart: unless-stopped
+    networks:
+      - app_net
+
+networks:
+  app_net:
+    external: true
