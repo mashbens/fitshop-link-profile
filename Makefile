@@ -4,8 +4,8 @@ NAME  ?= fitshop-linktree
 PORT  ?= 8091
 
 # Server VM (sama dengan undangan-nikah-arif)
-VM_HOST ?= root@103.147.32.28
-VM_PORT ?= 20262
+VM_HOST ?= root@31.59.119.251
+VM_PORT ?= 21149
 
 .DEFAULT_GOAL := help
 .PHONY: help dev build run fmt docker-build up down restart logs deploy nginx clean

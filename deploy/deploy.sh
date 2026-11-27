@@ -4,8 +4,8 @@
 # Login: SSH key, atau set SSHPASS=... (butuh sshpass) agar tidak ditanya password.
 set -euo pipefail
 
-HOST="${VM_HOST:-root@103.147.32.28}"
-PORT="${VM_PORT:-20262}"
+HOST="${VM_HOST:-root@31.59.119.251}"
+PORT="${VM_PORT:-21149}"
 APP_DIR="/root/fitshop-link-profile"
 REPO="https://github.com/mashbens/fitshop-link-profile.git"
 
